@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "API\\API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CURD_Product_MAUI\\CURD_Product_MAUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="API/API.csproj" />
+  <Project Path="CURD_Product_MAUI/CURD_Product_MAUI.csproj" Id="12850684-4d8f-409e-bbbc-663aa48f605d">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="ProductShared/ProductShared.csproj" Id="028daceb-f892-4f51-a730-415d7dda4b64" />
+</Solution>

@@ -1,0 +1,12 @@
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\bin\Debug\net11.0\ProductShared.deps.json
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\bin\Debug\net11.0\ProductShared.dll
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\bin\Debug\net11.0\ProductShared.pdb
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductShared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductShared.AssemblyInfoInputs.cache
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductShared.AssemblyInfo.cs
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductShared.csproj.CoreCompileInputs.cache
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductShared.dll
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\refint\ProductShared.dll
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductShared.pdb
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ref\ProductShared.dll
+D:\Programmer\MAUI\ASPCoreWebAPI_MAUI\ProductShared\obj\Debug\net11.0\ProductS.6D7A2B04.Up2Date

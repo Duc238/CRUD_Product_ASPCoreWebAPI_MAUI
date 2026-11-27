@@ -1,0 +1,11 @@
+<Shell
+    x:Class="CURD_Product_MAUI.AppShell"
+    xmlns:local="clr-namespace:CURD_Product_MAUI"
+    Title="CURD_Product_MAUI">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
