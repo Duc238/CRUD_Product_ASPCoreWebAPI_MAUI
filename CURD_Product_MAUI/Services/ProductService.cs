@@ -13,7 +13,7 @@ namespace CURD_Product_MAUI.Services
         public ProductService()
         {
             _httpClient = new HttpClient();
-            // Thay 5231 bằng port HTTP thực tế của API (chạy project API bằng IIS Express)
+            // Thay 5231 bằng port HTTP thực tế của API (chạy project API bằng http)
             _baseUrl = DeviceInfo.Platform == DevicePlatform.Android
                 ? "http://10.0.2.2:5231/api/Product"
                 : "http://localhost:5231/api/Product";
